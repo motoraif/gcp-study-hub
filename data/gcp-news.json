@@ -1,8 +1,44 @@
 {
-  "updated": "2026-11-16 17:33 UTC",
+  "updated": "2026-11-23 19:33 UTC",
   "note": "Cumulative Google Cloud news archive. Auto-appended weekly by GitHub Actions. Do not edit manually.",
-  "count": 67,
+  "count": 73,
   "items": [
+    {
+      "title": "NetApp Volumes",
+      "link": "https://docs.cloud.google.com/release-notes#November_23_2026",
+      "date": "2026-11-23",
+      "summary": "NetApp Volumes\nAnnouncement\nThrough December 31, 2026, Google Cloud NetApp Volumes sends email notifications\nto the Google group for NetApp Volumes maintenance, in addition to\nUnified Maintenance alerts.\nAfter December 31, 2026, NetApp Volumes no longer sends email notifications to\nthe Google group,"
+    },
+    {
+      "title": "App Engine flexible environment PHP",
+      "link": "https://docs.cloud.google.com/release-notes#November_21_2026",
+      "date": "2026-11-21",
+      "summary": "App Engine flexible environment PHP\nSecurity\nThe following runtime language contains important security updates:\n\nPHP 8.2 and later: 8.2.36, 8.3.37, 8.4.28, 8.5.13\n\nTake immediate action by rebuilding and redeploying your applications to pick up\nthe patched PHP runtime, and then remove any temporary"
+    },
+    {
+      "title": "Apigee hybrid",
+      "link": "https://docs.cloud.google.com/release-notes#November_20_2026",
+      "date": "2026-11-20",
+      "summary": "Apigee hybrid\nAnnouncement\nv1.17.5\nOn November 20, 2026 we released an updated version of the Apigee hybrid\nsoftware, v1.17.5.\n\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.17.5.\nFor information about new installations, see\nThe big picture.\n\nNote: This is a patch release. The c"
+    },
+    {
+      "title": "Agent Registry",
+      "link": "https://docs.cloud.google.com/release-notes#November_19_2026",
+      "date": "2026-11-19",
+      "summary": "Agent Registry\nFeature\nAgent Registry supports Model Context Protocol (MCP) tool protocol-level\nmetadata, including Identity-Aware Proxy (IAP) policy hints for tool enablement\nand human-in-the-loop (HITL) controls, as well as provider metadata attributes\n(Preview).\nFor more information, see\nMCP serv"
+    },
+    {
+      "title": "API Gateway",
+      "link": "https://docs.cloud.google.com/release-notes#November_18_2026",
+      "date": "2026-11-18",
+      "summary": "API Gateway\nFeature\nModel routers can route to Google API endpoints on different hosts\nA model router can now reference Google API backends on different hosts, for\nexample the global aiplatform.googleapis.com endpoint and a\nregional endpoint such as us-central1-aiplatform.googleapis.com,\nand in diff"
+    },
+    {
+      "title": "Access Context Manager",
+      "link": "https://docs.cloud.google.com/release-notes#November_17_2026",
+      "date": "2026-11-17",
+      "summary": "Access Context Manager\nFeature\nExtended session length for Workforce Identity Federation is\ngenerally available\n(GA) for OAuth apps owned by Google Cloud projects. You can configure sessions\nthat last up to 90 days by using project scopes. For more information, see\nConfigure extended session length "
+    },
     {
       "title": "Google Cloud Armor",
       "link": "https://docs.cloud.google.com/release-notes#November_16_2026",
