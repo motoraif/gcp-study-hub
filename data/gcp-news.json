@@ -1,8 +1,32 @@
 {
-  "updated": "2026-11-23 19:33 UTC",
+  "updated": "2026-11-30 20:33 UTC",
   "note": "Cumulative Google Cloud news archive. Auto-appended weekly by GitHub Actions. Do not edit manually.",
-  "count": 73,
+  "count": 77,
   "items": [
+    {
+      "title": "Google Cloud Contact Center as a Service",
+      "link": "https://docs.cloud.google.com/release-notes#November_27_2026",
+      "date": "2026-11-27",
+      "summary": "Google Cloud Contact Center as a Service\nAnnouncement\nGoogle Cloud CCaaS 6.38\nWe've released version 6.38 of Google Cloud CCaaS.\nThe timing of the update to your instance depends on the deployment schedule\nthat you have chosen. For more information, see Deployment\nschedules.\nFixed\nThis release addre"
+    },
+    {
+      "title": "Managed Service for Apache Airflow",
+      "link": "https://docs.cloud.google.com/release-notes#November_26_2026",
+      "date": "2026-11-26",
+      "summary": "Managed Service for Apache Airflow\nFeature\nAgentic upgrade check\nis available in Managed Airflow.\nBefore upgrading your environment, you can run an upgrade check in the Google\nCloud console to ask Managed Airflow Agent what changes your DAGs require to\nwork with a selected Airflow build or image ver"
+    },
+    {
+      "title": "BigQuery",
+      "link": "https://docs.cloud.google.com/release-notes#November_25_2026",
+      "date": "2026-11-25",
+      "summary": "BigQuery\nFeature\nYou can use cross-cloud connections to\nquery data in AWS, Azure, and Salesforce Data 360 from all BigQuery regions with\nmore feature availability than standard connections that use BigQuery Omni. This\nfeature is\ngenerally available\n(GA).\nDeprecated\nThe BigQuery Storage API v1beta1 i"
+    },
+    {
+      "title": "Apigee hybrid",
+      "link": "https://docs.cloud.google.com/release-notes#November_24_2026",
+      "date": "2026-11-24",
+      "summary": "Apigee hybrid\nAnnouncement\nv1.15.11\nOn November 24, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.15.11.\n\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.15.11.\nFor information about new installations, see\nThe big picture.\n\nNote: Before upgrading to v1.15."
+    },
     {
       "title": "NetApp Volumes",
       "link": "https://docs.cloud.google.com/release-notes#November_23_2026",
