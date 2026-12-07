@@ -1,8 +1,50 @@
 {
-  "updated": "2026-11-30 20:33 UTC",
+  "updated": "2026-12-07 21:05 UTC",
   "note": "Cumulative Google Cloud news archive. Auto-appended weekly by GitHub Actions. Do not edit manually.",
-  "count": 77,
+  "count": 84,
   "items": [
+    {
+      "title": "Agent Registry",
+      "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
+      "date": "2026-12-07",
+      "summary": "Agent Registry\nFeature\nCustomer-managed encryption keys (CMEK) for standalone skills in Agent Registry\nare\ngenerally available (GA).\nYou can protect skill payloads at rest in the us and eu locations with a\nCloud KMS key that you manage, and enforce CMEK protection by using\nOrganization Policy constr"
+    },
+    {
+      "title": "Google SecOps",
+      "link": "https://docs.cloud.google.com/release-notes#December_06_2026",
+      "date": "2026-12-06",
+      "summary": "Google SecOps\nFeature\nLog Types and Parsers in Content Hub\nYou can now browse, search, and inspect supported log types and parsers\n(default, custom, and parser extensions) from the Log Types and Parsers page\nin Content Hub. Filter log types by parser availability and ingestion\nstatus, inspect parsin"
+    },
+    {
+      "title": "Apigee hybrid",
+      "link": "https://docs.cloud.google.com/release-notes#December_04_2026",
+      "date": "2026-12-04",
+      "summary": "Apigee hybrid\nAnnouncement\nv1.15.12\nOn December 4, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.15.12.\n\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.15.12.\nFor information about new installations, see\nThe big picture.\n\nNote: This is a patch release. Th"
+    },
+    {
+      "title": "Agent Platform Workbench",
+      "link": "https://docs.cloud.google.com/release-notes#December_03_2026",
+      "date": "2026-12-03",
+      "summary": "Agent Platform Workbench\nDeprecated\nGemini CLI removed from Agent Platform Workbench images\nThe legacy Gemini CLI and its JupyterLab launcher extension have been removed\nfrom new Agent Platform Workbench VM and custom container images. Use the\nAntigravity CLI instead on Debian 12 (workbench-instance"
+    },
+    {
+      "title": "API Gateway",
+      "link": "https://docs.cloud.google.com/release-notes#December_02_2026",
+      "date": "2026-12-02",
+      "summary": "API Gateway\nFeature\nAPI Gateway agent skills\nAPI Gateway agent skills are available in the public\ngoogle/skills repository:\napi-gateway-openapi-spec-authoring,\napi-gateway-backend-security-and-rate-limiting, api-gateway-mcp-server, and\napi-gateway-troubleshooting. AI coding agents that use these ski"
+    },
+    {
+      "title": "Agent Platform Workbench",
+      "link": "https://docs.cloud.google.com/release-notes#December_01_2026",
+      "date": "2026-12-01",
+      "summary": "Agent Platform Workbench\nChange\n20261201-2230-rc0 Release\nChange\n20261201-2230-rc0 Release\nChange\nInstalled latest packages from upstream dependencies.\nChange\nInstalled latest packages from upstream dependencies.\nChange\nUpdated the Vertex AI Workbench JupyterLab extension.\nDeprecated\nRemoved the leg"
+    },
+    {
+      "title": "Agent Platform Workbench",
+      "link": "https://docs.cloud.google.com/release-notes#November_30_2026",
+      "date": "2026-11-30",
+      "summary": "Agent Platform Workbench\nChange\n20261130-2130-rc0 Release\nChange\nInstalled latest packages from upstream dependencies.\nChange\nThe Dataproc JupyterLab plugin is now turned off on instances whose workbench-jurisdiction metadata is set to a value other than global, regardless of the disable-mixer metad"
+    },
     {
       "title": "Google Cloud Contact Center as a Service",
       "link": "https://docs.cloud.google.com/release-notes#November_27_2026",
