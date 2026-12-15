@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-07 21:05 UTC",
+  "updated": "2026-12-15 04:08 UTC",
   "note": "Cumulative Google Cloud news archive. Auto-appended weekly by GitHub Actions. Do not edit manually.",
-  "count": 84,
+  "count": 91,
   "items": [
+    {
+      "title": "API Gateway",
+      "link": "https://docs.cloud.google.com/release-notes#December_14_2026",
+      "date": "2026-12-14",
+      "summary": "API Gateway\nFeature\nPost-quantum key exchange for connections to backends\nAPI Gateway is rolling out hybrid post-quantum key exchange\n(X25519MLKEM768) on TLS 1.3 connections from gateways to backend\nservices. It protects backend traffic against \"store now, decrypt later\"\nattacks, in which an attacke"
+    },
+    {
+      "title": "Google SecOps",
+      "link": "https://docs.cloud.google.com/release-notes#December_13_2026",
+      "date": "2026-12-13",
+      "summary": "Google SecOps\nFeature\nSelf-service migration of custom SOAR API calls to the Chronicle API\nGoogle SecOps now provides enhanced capabilities to perform self-service migration of custom API calls in SOAR custom integrations. Migrating these calls lets your custom code continue operating securely after"
+    },
+    {
+      "title": "Apigee API hub",
+      "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
+      "date": "2026-12-11",
+      "summary": "Apigee API hub\nFeature\nSpecification generation in API hub (Preview)\nAPI hub now supports specification generation under the Specification boost add-on, letting you automatically generate OpenAPI 3.x specifications from live Apigee X runtime traffic with no proxy or backend code changes. It infers p"
+    },
+    {
+      "title": "AlloyDB for PostgreSQL",
+      "link": "https://docs.cloud.google.com/release-notes#December_10_2026",
+      "date": "2026-12-10",
+      "summary": "AlloyDB for PostgreSQL\nFeature\nYou can estimate the peak memory required to build a Scalable Nearest Neighbors\n(ScaNN) index in AlloyDB for PostgreSQL by running the\ngoogle_vector.estimate_scann_min_build_mem() user-defined function (UDF). The\nUDF returns a suggested minimum setting in kilobytes (kB"
+    },
+    {
+      "title": "Apigee hybrid",
+      "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
+      "date": "2026-12-09",
+      "summary": "Apigee hybrid\nAnnouncement\nv1.16.16\nOn December 9, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.16.16.\n\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.16.16.\nFor information about new installations, see\nThe big picture.\n\nNote: This is a patch release. Th"
+    },
+    {
+      "title": "AlloyDB for PostgreSQL",
+      "link": "https://docs.cloud.google.com/release-notes#December_08_2026",
+      "date": "2026-12-08",
+      "summary": "AlloyDB for PostgreSQL\nFeature\nPrivate Service Connect is\nnow the default private IP connectivity option when you create an\nAlloyDB for PostgreSQL cluster in the Google Cloud console in a new Google Cloud project.\nPrivate Service Connect lets you connect to your instance from multiple\nVirtual Privat"
+    },
     {
       "title": "Agent Registry",
       "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
@@ -14,6 +50,12 @@
       "link": "https://docs.cloud.google.com/release-notes#December_06_2026",
       "date": "2026-12-06",
       "summary": "Google SecOps\nFeature\nLog Types and Parsers in Content Hub\nYou can now browse, search, and inspect supported log types and parsers\n(default, custom, and parser extensions) from the Log Types and Parsers page\nin Content Hub. Filter log types by parser availability and ingestion\nstatus, inspect parsin"
+    },
+    {
+      "title": "Gemini Enterprise",
+      "link": "https://docs.cloud.google.com/release-notes#December_05_2026",
+      "date": "2026-12-05",
+      "summary": "Gemini Enterprise\nFeature\nGemini Enterprise: Oracle NetSuite data store\nThe Oracle NetSuite data\nstore is generally available (GA) in Gemini Enterprise. You can connect Oracle\nNetSuite to search and read your NetSuite records, reports, saved searches, and\nFile Cabinet files, and, after an administra"
     },
     {
       "title": "Apigee hybrid",
