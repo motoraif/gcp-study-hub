@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-15 04:08 UTC",
+  "updated": "2026-12-21 17:19 UTC",
   "note": "Cumulative Google Cloud news archive. Auto-appended weekly by GitHub Actions. Do not edit manually.",
-  "count": 91,
+  "count": 98,
   "items": [
+    {
+      "title": "Backup and DR",
+      "link": "https://docs.cloud.google.com/release-notes#December_21_2026",
+      "date": "2026-12-21",
+      "summary": "Backup and DR\nFeature\nYou can configure custom backup labels on individual backup rules in a backup\nplan to organize, track, and filter backups by schedule or policy. For more\ninformation, see\nBackup labels.\nVertex AI Search\nFeature\nAgent Search: EXISTS filter for filtering search queries (GA)\nYou c"
+    },
+    {
+      "title": "Dataproc Metastore",
+      "link": "https://docs.cloud.google.com/release-notes#December_19_2026",
+      "date": "2026-12-19",
+      "summary": "Dataproc Metastore\nSecurity\nGoogle Cloud addressed\nCVE-2026-85269, an\nunauthenticated remote code execution vulnerability in Dataproc Metastore\nversions 2.3.6 and 3.1.2. Unsafe Kryo deserialization in the\nget_partitions_by_expr Thrift RPC caused the vulnerability.\nGoogle Cloud patched this vulnerabi"
+    },
+    {
+      "title": "AI Hypercomputer",
+      "link": "https://docs.cloud.google.com/release-notes#December_18_2026",
+      "date": "2026-12-18",
+      "summary": "AI Hypercomputer\nFeature\nPreview: Before you create Flex-start virtual machine (VM) instances, you\ncan view real-time resource availability and estimated wait durations across\nsupported GPU machine types and locations. This information helps you choose a\nmachine configuration and location with short"
+    },
+    {
+      "title": "Agent Assist",
+      "link": "https://docs.cloud.google.com/release-notes#December_17_2026",
+      "date": "2026-12-17",
+      "summary": "Agent Assist\nFeature\nAgent Assist offers sentiment analysis version 4 in General Availability (GA). Sentiment analysis v4 uses Gemini 3.5 Flash Lite to provide multimodal audio and text sentiment analysis on live customer conversations with low latency and improved accuracy.\nAlloyDB for PostgreSQL\nF"
+    },
+    {
+      "title": "AlloyDB for PostgreSQL",
+      "link": "https://docs.cloud.google.com/release-notes#December_16_2026",
+      "date": "2026-12-16",
+      "summary": "AlloyDB for PostgreSQL\nFeature\nDatabase server compatibility with PostgreSQL version 19 is available in\nPreview. You can\ncreate AlloyDB clusters\nwith PostgreSQL 19 compatibility by using the Google Cloud CLI\n(gcloud beta alloydb) or the AlloyDB API (v1beta). PostgreSQL 19 isn't\navailable in the Goog"
+    },
+    {
+      "title": "Access Approval",
+      "link": "https://docs.cloud.google.com/release-notes#December_15_2026",
+      "date": "2026-12-15",
+      "summary": "Access Approval\nFeature\nCluster Director is generally available\n(GA).\nAccess Transparency\nFeature\nCluster Director is generally available\n(GA).\nApigee API hub\nFeature\nSemantic cache and Model Armor metrics on the AI performance dashboard\nAdded semantic cache and Model Armor metrics to the AI perform"
+    },
     {
       "title": "API Gateway",
       "link": "https://docs.cloud.google.com/release-notes#December_14_2026",
@@ -14,6 +50,12 @@
       "link": "https://docs.cloud.google.com/release-notes#December_13_2026",
       "date": "2026-12-13",
       "summary": "Google SecOps\nFeature\nSelf-service migration of custom SOAR API calls to the Chronicle API\nGoogle SecOps now provides enhanced capabilities to perform self-service migration of custom API calls in SOAR custom integrations. Migrating these calls lets your custom code continue operating securely after"
+    },
+    {
+      "title": "Security Command Center",
+      "link": "https://docs.cloud.google.com/release-notes#December_12_2026",
+      "date": "2026-12-12",
+      "summary": "Security Command Center\nChange\nSecurity Command Center enforces an update throttle limit of 1 update every 15 seconds per\nfinding ID to maintain system stability. Requests from finding producers that\nexceed this threshold are throttled. For more information, see\nFinding update throttle\nand Quotas an"
     },
     {
       "title": "Apigee API hub",
